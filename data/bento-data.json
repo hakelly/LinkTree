@@ -1,0 +1,98 @@
+{
+  "profile": {
+    "id": "sample-user",
+    "name": "Your Name",
+    "handle": "your.handle",
+    "bio": {
+      "type": "doc",
+      "content": [
+        { "type": "paragraph", "content": [{ "text": "Welcome to my Bento links page!", "type": "text" }] },
+        { "type": "paragraph", "content": [{ "text": "Add your own links in the Admin panel.", "type": "text" }] }
+      ]
+    },
+    "image": "",
+    "bento": {
+      "items": [
+        {
+          "data": {
+            "id": "social-linkedin",
+            "href": "https://linkedin.com/in/your-name",
+            "type": "link",
+            "style": { "mobile": "2x2", "desktop": "2x2" },
+            "overrides": { "title": "LinkedIn" }
+          },
+          "position": { "mobile": { "x": 0, "y": 0 }, "desktop": { "x": 0, "y": 0 } }
+        },
+        {
+          "data": {
+            "id": "social-threads",
+            "href": "https://www.threads.net/@your.handle",
+            "type": "link",
+            "style": { "mobile": "2x2", "desktop": "2x2" },
+            "overrides": { "title": "Threads" }
+          },
+          "position": { "mobile": { "x": 0, "y": 2 }, "desktop": { "x": 2, "y": 0 } }
+        },
+        {
+          "data": {
+            "id": "social-instagram",
+            "href": "https://www.instagram.com/your.handle/",
+            "type": "link",
+            "style": { "mobile": "2x2", "desktop": "2x2" },
+            "overrides": { "title": "Instagram" }
+          },
+          "position": { "mobile": { "x": 0, "y": 4 }, "desktop": { "x": 4, "y": 0 } }
+        },
+        {
+          "data": {
+            "id": "social-blog",
+            "href": "https://your-blog.com",
+            "type": "link",
+            "style": { "mobile": "2x2", "desktop": "2x2" },
+            "overrides": { "title": "Blog" }
+          },
+          "position": { "mobile": { "x": 0, "y": 6 }, "desktop": { "x": 6, "y": 0 } }
+        },
+        {
+          "data": {
+            "id": "sample-link-1",
+            "href": "https://example.com/my-project",
+            "type": "link",
+            "style": { "mobile": "2x4", "desktop": "2x4" },
+            "category": "featured",
+            "overrides": { "title": "My Awesome Project", "category": "featured" }
+          },
+          "position": { "mobile": { "x": 0, "y": 8 }, "desktop": { "x": 0, "y": 2 } }
+        },
+        {
+          "data": {
+            "id": "sample-link-2",
+            "href": "https://example.com/portfolio",
+            "type": "link",
+            "style": { "mobile": "2x4", "desktop": "2x4" },
+            "category": "projects",
+            "overrides": { "title": "Portfolio", "category": "projects" }
+          },
+          "position": { "mobile": { "x": 0, "y": 10 }, "desktop": { "x": 0, "y": 4 } }
+        },
+        {
+          "data": {
+            "id": "sample-link-3",
+            "href": "https://example.com/newsletter",
+            "type": "link",
+            "style": { "mobile": "2x4", "desktop": "2x4" },
+            "category": "resources",
+            "overrides": { "title": "Subscribe to my Newsletter", "category": "resources" }
+          },
+          "position": { "mobile": { "x": 0, "y": 12 }, "desktop": { "x": 0, "y": 6 } }
+        }
+      ]
+    }
+  },
+  "site": {
+    "title": "My Bento",
+    "faviconType": "emoji",
+    "faviconEmoji": "🔗",
+    "faviconImage": ""
+  }
+}
